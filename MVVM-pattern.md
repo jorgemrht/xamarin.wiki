@@ -1,9 +1,5 @@
 # Model-View-ViewModel (MVVM) pattern
 
-![alt text](https://img.shields.io/badge/C%23-Xamarin-blue.svg)
-![alt text](https://img.shields.io/github/license/mashape/apistatus.svg)
-![alt text](https://img.shields.io/badge/progress-25%25-orange.svg)
-
 The purpose of this post is to provide an introduction to the Model-View-ViewModel (MVVM) pattern with Xamarin.It was created in 2005 by Ken Cooper y Ted Peters, two architects of software in Microsoft.
 
 

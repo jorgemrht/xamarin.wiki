@@ -10,9 +10,9 @@ The view if depends on 100% of the platform, you can not implement the view Andr
 
 * **The ViewModel** ....  Is an intermediary between view and model, encapsulates the presentation logic of the information in the view. The ViewModel have three responsibility:
 
-   1.  Notify the view of changes that occur in it and its properties.
-   2.  To control the interactions that happen in the view and to link them to actions in the model as click a   button using _commands_.
-   3. The one of recovering and "transforming" the information produced in the model and linking it with the view as for date or boolean (yes or no).
+   *  Notify the view of changes that occur in it and its properties.
+   *   To control the interactions that happen in the view and to link them to actions in the model as click a   button using _commands_.
+   *  The one of recovering and "transforming" the information produced in the model and linking it with the view as for date or boolean (yes or no).
 
 * **The Model** .... The model abstracts the data source and logic of the application. Here you can observe the access to database, connection with web services or validations associated with logic. Do not forget, our model must be independent of the platform where our application is running (_platform agnostic_). We must not worry how the data are presented to the user. 
 
